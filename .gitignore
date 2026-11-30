@@ -1,0 +1,34 @@
+
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Bb]uild/
+/[Bb]uilds/
+
+# Generated IDE files
+*.csproj
+*.sln
+*.slnx
+*.user
+.vs/
+
+# Android builds
+*.apk
+*.aab
+*.symbols.zip
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
