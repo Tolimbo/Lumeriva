@@ -1,4 +1,0 @@
-repository "Lumeriva/Lumeriva@9072485861940@cloud"
-  path "/"
-    br "/main"
-    co "/main"

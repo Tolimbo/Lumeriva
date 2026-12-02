@@ -32,3 +32,22 @@
 *.jks
 *.p12
 *.pem
+
+# Local backups and builds
+/Backups/
+/Builds/
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+*.apk
+*.aab
+*.symbols.zip
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*.keystore
+*.jks
+.env
+.env.*
+.DS_Store
+
+/.plastic/
